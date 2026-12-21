@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 252" width="1200" height="252" role="img" aria-labelledby="title desc">
+  <title id="title">Tugma ATS</title>
+  <desc id="desc">Applicant tracking for small Philippine teams. A rising sun over layered green fields.</desc>
+  <defs>
+    <clipPath id="crop"><rect width="1200" height="252" rx="24"/></clipPath>
+    <path id="row" d="M645 254 Q860 156 1050 225 T1360 198"/>
+    <path id="bird" d="M0 0 l11 5 12 -7"/>
+  </defs>
+  <g clip-path="url(#crop)">
+    <rect width="1200" height="252" fill="#103b34"/>
+    <circle cx="1004" cy="119" r="67" fill="#ffdb88"/>
+    <g fill="none" stroke="#b6f5cb" stroke-width="3.2" stroke-linecap="round">
+      <use href="#bird" x="784" y="90"/><use href="#bird" x="821" y="68"/><use href="#bird" x="873" y="101"/>
+    </g>
+    <path d="M610 260 Q807 132 992 134 T1250 80 V260Z" fill="#276555"/>
+    <path d="M520 260 Q610 124 825 184 T1220 153 V260Z" fill="#33846a"/>
+    <path d="M632 252 Q860 147 1050 216 T1360 189 V300 H632Z" fill="#55ad81"/>
+    <g fill="none" stroke="#a0d6a5" stroke-width="2">
+      <use href="#row"/><use href="#row" y="10"/><use href="#row" y="20"/><use href="#row" y="30"/><use href="#row" y="40"/>
+    </g>
+    <path d="M408 260 Q593 174 811 260Z" fill="#226853"/>
+    <g transform="translate(59 56) scale(2.4)">
+      <path d="M0 4H16V20Z" fill="#b6f5cb"/><path d="M19 4H35L19 20Z" fill="#d2f583"/><path d="M10 18H25L17.5 33Z" fill="#52dbab"/>
+    </g>
+    <g font-family="Segoe UI,Arial,sans-serif">
+      <text x="162" y="125" fill="white" font-size="84" font-weight="700" letter-spacing="-3">Tugma</text>
+      <text x="438" y="123" fill="#b6f5cb" font-size="32" font-weight="600">ATS</text>
+      <text x="63" y="187" fill="#ddf5ed" font-size="27">Applicant tracking for small Philippine teams</text>
+    </g>
+  </g>
+</svg>
