@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/design/tugma-banner.svg" alt="Tugma ATS — Applicant tracking for small Philippine teams" width="100%">
+  <img src="docs/design/tugmaph-banner.svg" alt="TugmaPH — Applicant tracking for small Philippine teams" width="100%">
 </p>
 
 <p align="center">
@@ -19,13 +19,13 @@
   <a href="#roadmap">Roadmap</a>
 </p>
 
-![Tugma hiring overview with four open roles, a five-stage pipeline and the day's interviews](docs/screenshots/overview.png)
+![TugmaPH hiring overview with four open roles, a five-stage pipeline and the day's interviews](docs/screenshots/overview.png)
 
 <p align="center"><sub>Hiring overview · Fictional team in Bacolod City · Sample records</sub></p>
 
 ## Application tour
 
-**Tugma 0.1.0 is an interactive preview.** Explore seven screens offline without an account. Start with today’s interviews, see who applied most recently, or follow applicants through the hiring stages.
+**TugmaPH 0.1.0 is an interactive preview.** Explore seven screens offline without an account. Start with today’s interviews, see who applied most recently, or follow applicants through the hiring stages.
 
 The preview uses fictional records. Importing résumés, editing profiles, scheduling interviews and saving changes are unavailable.
 
@@ -51,4 +51,4 @@ Mika’s résumé lists skills in a colored sidebar and work experience in a sec
 
 - **Offline résumé reading** for traditional, colorful and multi-column designs, with uncertain details flagged for review.
 - **Optional cloud assistance** for difficult documents, with offline reading available independently.
-- **Connections to Workforce HR and ComplyPH** for teams that use those applications.
+- **Connections to WorkforcePH HR and ComplyPH** for teams that use those applications.

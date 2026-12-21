@@ -142,7 +142,7 @@ pub fn table(p: &Painter, r: Rect, rows: usize) {
         }
     }
 }
-impl Tugma {
+impl TugmaPh {
     fn section(&mut self, ui: &Ui, r: Rect, title: &str, target: Page) {
         let p = ui.painter();
         panel(p, r);

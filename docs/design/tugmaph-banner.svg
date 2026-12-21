@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 252" width="1200" height="252" role="img" aria-labelledby="title desc">
-  <title id="title">Tugma ATS</title>
+  <title id="title">TugmaPH</title>
   <desc id="desc">Applicant tracking for small Philippine teams. A rising sun over layered green fields.</desc>
   <defs>
     <clipPath id="crop"><rect width="1200" height="252" rx="24"/></clipPath>
@@ -23,8 +23,8 @@
       <path d="M0 4H16V20Z" fill="#b6f5cb"/><path d="M19 4H35L19 20Z" fill="#d2f583"/><path d="M10 18H25L17.5 33Z" fill="#52dbab"/>
     </g>
     <g font-family="Segoe UI,Arial,sans-serif">
-      <text x="162" y="125" fill="white" font-size="84" font-weight="700" letter-spacing="-3">Tugma</text>
-      <text x="438" y="123" fill="#b6f5cb" font-size="32" font-weight="600">ATS</text>
+      <text x="162" y="125" fill="white" font-size="84" font-weight="700" letter-spacing="-3">Tugma<tspan fill="#b6f5cb">PH</tspan></text>
+
       <text x="63" y="187" fill="#ddf5ed" font-size="27">Applicant tracking for small Philippine teams</text>
     </g>
   </g>

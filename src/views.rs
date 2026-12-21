@@ -172,7 +172,7 @@ pub fn settings(p: &Painter, r: Rect) {
         p,
         x,
         y + 529.,
-        "Tugma ATS   ·   v0.1.0   ·   Interface preview",
+        "TugmaPH   ·   v0.1.0   ·   Interface preview",
         13.,
         DIM,
     );

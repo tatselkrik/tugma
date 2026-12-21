@@ -1,6 +1,6 @@
 use super::*;
 
-fn click(ctx: &Context, app: &mut Tugma, size: Vec2, pos: Pos2) {
+fn click(ctx: &Context, app: &mut TugmaPh, size: Vec2, pos: Pos2) {
     for pressed in [None, Some(true), Some(false)] {
         let mut events = vec![Event::PointerMoved(pos)];
         if let Some(pressed) = pressed {
@@ -25,7 +25,7 @@ fn sidebar_navigates_at_both_widths() {
     for size in [vec2(1280., 840.), vec2(820., 540.)] {
         let ctx = Context::default();
         fonts(&ctx);
-        let mut app = Tugma::default();
+        let mut app = TugmaPh::default();
         for (y, target) in [
             (184., Jobs),
             (230., Applicants),
@@ -45,7 +45,7 @@ fn overview_links_and_collapse() {
     let size = vec2(1280., 840.);
     let ctx = Context::default();
     fonts(&ctx);
-    let mut app = Tugma::default();
+    let mut app = TugmaPh::default();
     for (x, y, target) in [
         (1190., 114., Overview),
         (840., 322., Pipeline),

@@ -11,6 +11,7 @@ mod views;
 use eframe::egui::*;
 use style::*;
 
+// Keep the original Windows application identity across display name changes.
 const ID: &str = "io.github.tatselkrik.tugma";
 #[derive(Default, Clone, Copy, PartialEq, Eq, Debug, Hash)]
 enum Page {
@@ -54,18 +55,18 @@ impl Page {
 }
 
 #[derive(Default)]
-struct Tugma {
+struct TugmaPh {
     page: Page,
     collapsed: bool,
 }
 
 fn main() -> eframe::Result {
-    let app = Tugma::default();
+    let app = TugmaPh::default();
     let size = vec2(1280., 840.);
     #[cfg(feature = "preview")]
     let (app, size) = {
         let mut app = app;
-        if let Ok(page) = std::env::var("TUGMA_VIEW") {
+        if let Ok(page) = std::env::var("TUGMAPH_VIEW") {
             app.page = PAGES
                 .into_iter()
                 .find(|p| p.title() == page)
@@ -73,7 +74,7 @@ fn main() -> eframe::Result {
         }
         (
             app,
-            if std::env::var_os("TUGMA_COMPACT").is_some() {
+            if std::env::var_os("TUGMAPH_COMPACT").is_some() {
                 vec2(860., 600.)
             } else {
                 size
@@ -82,7 +83,7 @@ fn main() -> eframe::Result {
     };
     let options = eframe::NativeOptions {
         viewport: ViewportBuilder::default()
-            .with_title("Tugma  •  Applicant Tracking System")
+            .with_title("TugmaPH  •  Applicant Tracking System")
             .with_app_id(ID)
             .with_icon(shell::app_icon())
             .with_drag_and_drop(false)
@@ -103,13 +104,13 @@ fn main() -> eframe::Result {
     )
 }
 
-impl eframe::App for Tugma {
+impl eframe::App for TugmaPh {
     fn ui(&mut self, ui: &mut Ui, _: &mut eframe::Frame) {
         self.draw(ui)
     }
 }
 
-impl Tugma {
+impl TugmaPh {
     fn draw(&mut self, ui: &mut Ui) {
         let bounds = ui.max_rect();
         let compact = bounds.width() < 1040.;

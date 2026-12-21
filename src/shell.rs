@@ -102,7 +102,7 @@ pub fn inactive(ui: &Ui, r: Rect, text: &str) {
         .on_hover_cursor(CursorIcon::NotAllowed)
         .on_hover_text("UI preview only. This action is disabled.");
 }
-impl Tugma {
+impl TugmaPh {
     pub fn sidebar(&mut self, ui: &Ui, r: Rect) {
         let p = ui.painter();
         let wide = r.width() > 100.;
@@ -117,8 +117,14 @@ impl Tugma {
             p.add(Shape::convex_polygon(points, col, Stroke::NONE));
         }
         if wide {
-            strong(p, x + 66., y + 38., "Tugma", 27., PAPER);
-            strong(p, x + 159., y + 42., "ATS", 11.5, MINT);
+            let word = p.text(
+                pos2(x + 66., y + 38.),
+                Align2::LEFT_CENTER,
+                "Tugma",
+                font(27., "bold"),
+                PAPER,
+            );
+            strong(p, word.right(), y + 38., "PH", 27., MINT);
             strong(p, x + 26., y + 100., "RECRUITMENT", 11., c(0x95b9ae));
             strong(p, x + 26., y + 382., "WORKSPACE", 11., c(0x95b9ae));
         }
